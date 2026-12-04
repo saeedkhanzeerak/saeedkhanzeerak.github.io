@@ -40,12 +40,12 @@ It is designed for clients, collaborators, and recruiters who want to explore my
 ---
 
 ## 🔹 Contact
-📧 **Email**: saeedkhanzeerak@gmail.com  
+📧 **Email**: saeed@geovarix.com  
 🔗 **LinkedIn**: [linkedin.com/in/saeedkhanzeerak](https://linkedin.com/in/saeedkhanzeerak)  
 🔗 **GitHub**: [github.com/saeedkhanzeerak](https://github.com/saeedkhanzeerak)  
 
 ---
 
-© 2025 Muhammad Saeed Akhtar. All rights reserved.
+© 2026 Muhammad Saeed Akhtar. All rights reserved.
 
 
