@@ -241,15 +241,16 @@ document.addEventListener('DOMContentLoaded', function() {
     // Counter animation for stats
     function animateCounter(element, target, duration = 2000) {
         let start = 0;
+        const suffix = element.textContent.includes('%') ? '%' : '+';
         const increment = target / (duration / 16);
         
         function updateCounter() {
             start += increment;
             if (start < target) {
-                element.textContent = Math.floor(start) + '+';
+                element.textContent = Math.floor(start) + suffix;
                 requestAnimationFrame(updateCounter);
             } else {
-                element.textContent = target + '+';
+                element.textContent = target + suffix;
             }
         }
         
